@@ -2,19 +2,20 @@
 This course is for summer undergraduates performing research in astrophysics at University of Toronto.  The goal is to provide training to help students be successful with the computation aspects of their summer research program.
 
 ===Logistics===
-The course will run every afternoon from '''1:30pm to 5:30pm''', from '''Tuesday May 3''' to '''Friday May 13'''.
+The course will run every afternoon from '''1:00pm to 5:00pm''', from '''Tuesday May 9''' to '''Friday May 19'''.
 This 4-hour block will be split into two hours of lecture followed by two hours of tutorial time, in which students will work on their course homework.
 
-Location: '''MP 257''' -- computer lab on the 2nd floor of the physics building.
+Location: '''SSH 561''' -- computer lab on the lower level of Sidney Smith (just north of the physics building).
 
 ===Instructors===
-*Course coordinator: Alex van Engelen -- engelen at cita utoronto ca
-*Tutorial TA: Heather Fong -- hfong at cita utoronto ca
+*Course coordinator: Norm Murray -- murray at cita utoronto ca
+*Tutorial TA: 
 *Lecturers:
-**Alex van Engelen -- engelen at cita utoronto ca 
-**Claire Xu -- xyu at cita utoronto ca
+**Terrence Tricco -- ttricco at cita utoronto ca 
+**Carl Haster -- haster at cita utoronto ca
 **Mike Nolta -- mike at nolta net
-**Niels Oppermann -- niels at cita utoronto ca
+**Katerina Chatziioannou -- kchatziioannou at cita utoronto ca
+**Alex van Engelen -- engelen at cita utoronto ca
 **Joel Meyers -- jmeyers at cita utoronto ca
 **Dan Tamayo -- dtamayo at cita utoronto ca
 
@@ -28,39 +29,39 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |Instructor
 |Topic
 |-
-|1. Tues May 3
-|Claire (brief intro by Alex)
+|1. Tues May 9
+|Norm
 |[[Lecture 1 |Scientific computing workflow in Linux]]
 |-
-|2. Weds May 4
-|Alex
+|2. Weds May 10
+|Norm
 |Language intro example: python
 |-
-|3. Thurs May 5
-|Alex
+|3. Thurs May 11
+|Terrence
 |Intro to Numerical Computing
 |-
-|4. Fri May 6
+|4. Fri May 12
 |Mike
 |High-performance Computing (Scinet)
 |-
-|5. Mon May 9
-|Alex
+|5. Mon May 15
+|Carl
 |Statistics and Data Analysis Tools
 |-
-|6. Tues May 10
-|Niels
+|6. Tues May 16
+|Katerina
 |Monte Carlo Methods
 |-
-|7. Weds May 11
+|7. Weds May 17
 |Alex
 |Fourier Methods
 |-
-|8. Thurs May 12
+|8. Thurs May 18
 |Dan
 |Machine Learning
 |-
-|9. Fri May 13
+|9. Fri May 19
 |Joel
 |Symbolic Computation
 |-
@@ -68,7 +69,7 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 ===Homeworks===
 In the first week students will work on a homework problem set related to the first week's lectures.  For the second week they will work on a week-long project that will be closely related to the research they do for the rest of the summer.  They will hand in their results for this project at the end of the course.
 
-The first problem set can be found [[here|https://github.com/ajvanengelen/cta200h/blob/master/problemset1/problemset1.pdf]]  '''The due date has been moved to 1:30pm on Tuesday May 10.'''
+The first problem set can be found [[here|https://github.com/ttricco/cta200h/blob/master/problemset1/problemset1.pdf]]  
 
 ===Using the System===
 See [[Login Info|this page]] on how to use the computing resources.
