@@ -1,10 +1,10 @@
-# cta200 2016 Computing Information Sheet
+# CTA200h 2017 Computing Information Sheet
 
-Welcome to the CITA Computing Course 2016! If you do not already have a CITA account, a course account is assigned to you and a sheet with your username and password should accompany this instruction. Below is some information to get you started with the CITA computing resources.
+Welcome to the CITA Computing Course 2017! If you do not already have a CITA account, a course account is assigned to you and a sheet with your username and password should accompany this instruction. Below is some information to get you started with the CITA computing resources.
 
 For more information, please visit the CITA Wiki at [http://wiki.cita.utoronto.ca/]()
 
-## Access CITA Computing System from a Computer in MP257
+## Access CITA Computing System from a Computer in SS561
 
 A server is assigned to you based on where you are seated according to this diagram:
 
