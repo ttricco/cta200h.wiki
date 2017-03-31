@@ -1,4 +1,4 @@
-# CTA200h 2017 Computing Information Sheet
+# CTA200H 2017 Computing Information Sheet
 
 Welcome to the CITA Computing Course 2017! If you do not already have a CITA account, a course account is assigned to you and a sheet with your username and password should accompany this instruction. Below is some information to get you started with the CITA computing resources.
 
