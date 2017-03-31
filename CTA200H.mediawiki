@@ -35,35 +35,35 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |-
 |2. Weds May 10
 |Norm
-|Language intro example: python
+|[https://github.com/ttricco/cta200h/tree/master/lecture2 Language intro example: python] 
 |-
 |3. Thurs May 11
 |Terrence
-|Intro to Numerical Computing
+|[https://github.com/ttricco/cta200h/tree/master/lecture3  Intro to Numerical Computing]
 |-
 |4. Fri May 12
 |Mike
-|High-performance Computing (Scinet)
+|[https://github.com/ttricco/cta200h/tree/master/lecture4 High-performance Computing (Scinet)]
 |-
 |5. Mon May 15
 |Carl
-|Statistics and Data Analysis Tools
+|[https://github.com/ttricco/cta200h/tree/master/lecture5 Statistics and Data Analysis Tools]
 |-
 |6. Tues May 16
 |Katerina
-|Monte Carlo Methods
+|[https://github.com/ttricco/cta200h/tree/master/lecture6 Monte Carlo Methods]
 |-
 |7. Weds May 17
 |Alex
-|Fourier Methods
+|[https://github.com/ttricco/cta200h/tree/master/lecture7 Fourier Methods]
 |-
 |8. Thurs May 18
 |Dan
-|Machine Learning
+|[https://github.com/ttricco/cta200h/tree/master/lecture8 Machine Learning]
 |-
 |9. Fri May 19
 |Joel
-|Symbolic Computation
+|[https://github.com/ttricco/cta200h/tree/master/lecture9 Symbolic Computation]
 |-
 
 ===Homeworks===
