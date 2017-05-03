@@ -58,12 +58,12 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |[https://github.com/ttricco/cta200h/tree/master/lecture7 Fourier Methods]
 |-
 |8. Thurs May 18
-|Dan
-|[https://github.com/ttricco/cta200h/tree/master/lecture8 Machine Learning]
-|-
-|9. Fri May 19
 |Joel
 |[https://github.com/ttricco/cta200h/tree/master/lecture9 Symbolic Computation]
+|-
+|9. Fri May 19
+|Dan
+|[https://github.com/ttricco/cta200h/tree/master/lecture8 Machine Learning]
 |-
 
 ===Homeworks===
