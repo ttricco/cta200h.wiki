@@ -1,24 +1,30 @@
-# CTA200H 2017 Computing Information Sheet
+# CTA200 2017 Computing Information Sheet
 
 Welcome to the CITA Computing Course 2017! If you do not already have a CITA account, a course account is assigned to you and a sheet with your username and password should accompany this instruction. Below is some information to get you started with the CITA computing resources.
 
 For more information, please visit the CITA Wiki at [http://wiki.cita.utoronto.ca/]()
 
-## Access CITA Computing System from a Computer in SS561
+## Access CITA Computing System from a Computer in SSH561
 
 A server is assigned to you based on where you are seated according to this diagram:
 
-            ----------
-            | podium |
-            ----------
-    ---------------------------
-    |   cosmo1   |   cosmo2   |
-    ---------------------------
-    |   cosmo4   |   cosmo3   |
-    ---------------------------
-            ----------
-            |  door  |
-            ----------
+						         ----------
+						         | podium |
+						         ----------
+						    ------------------------
+						    |        |        |Door|
+						    |        |        |-----
+						    | cosmo1 | cosmo2 |
+						    |        |        |
+						    |        |        |
+						    -------------------
+						    |        |        |
+						    |        |        |
+						    | cosmo1 | cosmo2 |
+						    |        |        |-----
+						    |        |        |Door|
+						    -----------------------
+
 
 
 1. Open a "**Cygwin64 Terminal**" and enter the following, replacing [server] and [username] with your assigned server -- **cosmo1**, **cosmo2**, **cosmo3** or **cosmo4** and username.
@@ -27,7 +33,7 @@ A server is assigned to you based on where you are seated according to this diag
 
     - If prompt "Are you sure you want to continue connecting (yes/no)?", type "yes".
     - **NB**: This terminal needs to remain open in order to maintain connection to the CITA system.
-2. Open the "**TigerVNC Viewer**", enter the following then click "Connect".
+2. Open the "**RealVNC**", enter the following then click "Connect".
 
     `localhost:12`
 3. A new window with graphic desktop should pop up. Enter your CITA or course username and password to log in.
@@ -42,7 +48,7 @@ The same commands also work on your personal computer. You just need to install 
 
 On the `cosmoN` desktop open a terminal and do the following:
 
-```bash
+```
 /cita/local/bin/passwd
 # enter old password
 # enter new password and confirm
@@ -61,15 +67,15 @@ software including Matlab, Mathematica (limited number of licenses), IDL, and li
 
 and to load a particular set of modules type e.g.,
 
-`module load gcc/4.9.2 openmpi/1.8.4-gcc-4.9.2`
+`module load gcc/6.3.0 openmpi/2.0.1-gcc-6.3.0`
 
-This would load version 4.9.2 of the gnu compilers along with the OpenMPI libraries and compilation wrappers
+This would load version 6.3.0 of the gnu compilers along with the OpenMPI libraries and compilation wrappers
 for parallel programmes. Type `module` alone to see the various options available with the module command.
 
-For **Python**, the current latest version on our system is 2.7.10. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes.
+For **Python**, the current latest version on our system is 2.7.13. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes.
 
 To load this version of Python, type
 
-`module load gcc/4.9.1 python/2.7.9-rolling`
+`module load gcc/5.4.0 python/2.7.13`
 
 Please refer to article "[Using and Developing with Python](http://wiki.cita.utoronto.ca/mediawiki/index.php/Using_and_Developing_with_Python)" in the CITA wiki for instructions on installing Python modules on your own.
