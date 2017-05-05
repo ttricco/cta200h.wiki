@@ -1,4 +1,4 @@
-# CTA200 2017 Computing Information Sheet
+# CTA200 2017 Computing Information
 
 Welcome to the CITA Computing Course 2017! If you do not already have a CITA account, a course account is assigned to you and a sheet with your username and password should accompany this instruction. Below is some information to get you started with the CITA computing resources.
 
@@ -58,7 +58,7 @@ exit
 **Please destroy the sheet of paper with username and password after password change.**
 
 
-## Software Environment
+## Software Environment -- modules
 
 CITA servers run Linux CentOS 6 and come with the usual compilers (gcc, gfortran, icc, ifort), python, scientific
 software including Matlab, Mathematica (limited number of licenses), IDL, and libraries such as OpenMPI, fftw, gsl and much more. Multiple versions of most libraries exist according to need and are activated using the **modules** environment. For example, to view the available modules type:
@@ -79,3 +79,17 @@ To load this version of Python, type
 `module load gcc/5.4.0 python/2.7.13`
 
 Please refer to article "[Using and Developing with Python](http://wiki.cita.utoronto.ca/mediawiki/index.php/Using_and_Developing_with_Python)" in the CITA wiki for instructions on installing Python modules on your own.
+
+# Remove lock from running firefox process
+
+Firefox cannot run on multiple sessions. If you exit a VNC session while firefox is still running, the next time you connect to VNC and start firefox you may encounter the error "firefox is already running". The first thing you need to do is to find the running firefox process and terminate it.
+
+`ps aux | grep $USER.*firefox | grep -v grep | awk '{print $2}' | xargs kill -9`
+
+You may want to run this on all cosmoN servers you connected to before.
+
+If this doesn't work you may need to manually remove the lock files left by previous instances of firefox.
+
+`cd ~/.mozilla/firefox/[Profile name]/` where [Profile name] is a random looking string followed by '.default-' and a numerical sequence. Then remove two files 'lock' and '.parentlock'
+
+`rm lock .parentlock`
