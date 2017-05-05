@@ -72,4 +72,8 @@ In the first week students will work on a homework problem set related to the fi
 The first problem set can be found [[here|https://github.com/ttricco/cta200h/blob/master/problemset1/problemset1.pdf]]  
 
 ===Using the System===
+To download all course material to your computer:
+
+'''git clone https://github.com/ttricco/cta200h.git'''
+
 See [[Login Info|this page]] on how to use the computing resources.
