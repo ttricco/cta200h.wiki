@@ -9,7 +9,7 @@ Location: '''SSH 561''' -- computer lab on the lower level of Sidney Smith Hall 
 
 ===Instructors===
 *Course coordinator: Norm Murray -- murray at cita utoronto ca
-*Tutorial TA: 
+*Tutorial TA: George Stein -- gstein at cita utoronto ca
 *Lecturers:
 **Terrence Tricco -- ttricco at cita utoronto ca 
 **Carl Haster -- haster at cita utoronto ca
