@@ -76,4 +76,4 @@ To download all course material to your computer:
 
 '''git clone https://github.com/ttricco/cta200h.git'''
 
-See [[Login Info|this page]] on how to use the computing resources.
+See [[Computing-System-Information|this page]] on how to use the computing resources.
