@@ -27,13 +27,13 @@ A server is assigned to you based on where you are seated according to this diag
 
 
 
-1. Open a "**Cygwin64 Terminal**" and enter the following, replacing [server] and [username] with your assigned server -- **cosmo1**, **cosmo2**, **cosmo3** or **cosmo4** and username.
+1. Go to "Search files & programs", type "cygwin" to open a "**Cygwin64 Terminal**" and enter the following, replacing [server] and [username] with your assigned server -- **cosmo1**, **cosmo2**, **cosmo3** or **cosmo4** and username.
 
     `ssh -g -L5912:[server]:5912 [username]@gw2.cita.utoronto.ca`
 
     - If prompt "Are you sure you want to continue connecting (yes/no)?", type "yes".
     - **NB**: This terminal needs to remain open in order to maintain connection to the CITA system.
-2. Open the "**RealVNC**", enter the following then click "Connect".
+2. Go to "Search files & programs", type "vnc" to open the "**VNC Viewer**", enter the following then click "Connect".
 
     `localhost:12`
 3. A new window with graphic desktop should pop up. Enter your CITA or course username and password to log in.
