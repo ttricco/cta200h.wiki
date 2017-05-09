@@ -10,7 +10,7 @@
 distribution in my home directory /home/cta200. There's a Python script
 that generates the plot from an output file. Please copy the project
 into your `/mnt/scratch-lustre` space and run it with different
-parameters. I compiled with gcc/4.9.2, but other versions should work
+parameters. I compiled with gcc/5.4.0, but other versions should work
 too. You can change the geometry and deviation. Run it with "-help" to
 get the options.
 
@@ -58,7 +58,7 @@ Consider where to put the following:
     - Module system
         - `module avail`
         - `module avail gcc`
-        - `module load gcc/4.9.2`
+        - `module load gcc/5.4.0`
 - Compile the C code
     - Suggestion: First by hand then with Makefile
     - Minimal example: `g++ gauss2d.cc -o gauss2d`
@@ -72,6 +72,7 @@ Consider where to put the following:
 ### Plotting
 
 - Usual ways to run a python script
+   - load python module `module load python/2.7.12`
     - `./script.py`
     - `python script.py`
     - Check the first line of this script with `head -1 plot.py`
