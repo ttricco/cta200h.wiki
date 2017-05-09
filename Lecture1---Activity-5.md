@@ -16,7 +16,7 @@ Here we will set up a virtual environment using python version 2.7.10.
 ```bash
 module purge
 cd /mnt/scratch-lustre/$USER
-module load gcc/4.9.2 python/2.7.10-rolling
+module load gcc/4.9.2 python/2.7.10
 virtualenv --no-site-packages venv-2.7.10
 module unload python
 source venv-2.7.10/bin/activate
