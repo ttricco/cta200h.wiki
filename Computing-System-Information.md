@@ -20,7 +20,7 @@ A server is assigned to you based on where you are seated according to this diag
 						    -------------------
 						    |        |        |
 						    |        |        |
-						    | cosmo1 | cosmo2 |
+						    | cosmo3 | cosmo4 |
 						    |        |        |-----
 						    |        |        |Door|
 						    -----------------------
