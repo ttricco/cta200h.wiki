@@ -135,7 +135,7 @@ git init --bare
 Set up a git repository in the project directory.
 
 ```bash
-cd mkdir /mnt/scratch-lustre/$USER/gauss2d
+cd /mnt/scratch-lustre/$USER/gauss2d
 git init
 echo "*.o" > .gitignore
 ```
@@ -152,7 +152,7 @@ git log
 Specify remote repository then confirm in the config file
 
 ```bash
-git remote add origin /home/cta200/repos/gauss2d.git
+git remote add origin /home/$USER/repos/gauss2d.git
 cat .git/config
 ```
 
