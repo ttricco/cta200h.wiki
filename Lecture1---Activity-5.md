@@ -49,8 +49,7 @@ define an alias in `~/.bashrc`.
 
 ```bash
 # /home/$USER/.bashrc
-alias venv="module load gcc/4.9.2; source
-/mnt/scratch-lustre/$USER/venv-2.7.13/bin/activate"
+alias venv="module load gcc/4.9.2; source /mnt/scratch-lustre/$USER/venv-2.7.13/bin/activate"
 ```
 
 Source it to put the alias into effect
