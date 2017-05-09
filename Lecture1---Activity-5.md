@@ -11,15 +11,21 @@ modules, using virtual environment is highly recommended as without it
 module dependencies tend to become unmanageable as the project grows and
 ages.
 
-Here we will set up a virtual environment using python version 2.7.10.
+Here we will set up a virtual environment using python version 2.7.13.
+
+First, find out which version of gcc it depends on by looking for 'prereq' in the output of
+
+`module show python/2.7.13`.
+
+Procedure to set up the virtual environment.
 
 ```bash
 module purge
 cd /mnt/scratch-lustre/$USER
-module load gcc/4.9.2 python/2.7.10
-virtualenv --no-site-packages venv-2.7.10
+module load gcc/5.4.0 python/2.7.13
+virtualenv --no-site-packages venv-2.7.13
 module unload python
-source venv-2.7.10/bin/activate
+source venv-2.7.13/bin/activate
 ```
 
 Virtual environment is ready to use. To go back to the system python, type
@@ -35,7 +41,7 @@ ourselves, such as matplotlib, numpy and astropy. But that's easy, just
 Try `pip install matplotlib`
 
 `--user` option is not needed because files are written to your
-`/mnt/scratch-lustre/$USER/venv-2.7.10`, ie. not a system location.
+`/mnt/scratch-lustre/$USER/venv-2.7.13`, ie. not a system location.
 
 In the future you always have to load that specific `gcc` module and run
 the `source` command to use this environment. To save some typing,
@@ -44,7 +50,7 @@ define an alias in `~/.bashrc`.
 ```bash
 # /home/$USER/.bashrc
 alias venv="module load gcc/4.9.2; source
-/mnt/scratch-lustre/cta200/venv-2.7.10/bin/activate"
+/mnt/scratch-lustre/cta200/venv-2.7.13/bin/activate"
 ```
 
 Source it to put the alias into effect
