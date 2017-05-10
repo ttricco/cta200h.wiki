@@ -14,4 +14,8 @@ Host *.cita.utoronto.ca
     ProxyCommand ssh <username>@gw.cita.utoronto.ca nc %h %p
 ```
 
-With this you will be able to run the same git command. Note that you will prompt you password twice, once from your computer to gateway, again from gateway to the server.
+With this you will be able to run the same git command. For example [[Lecture1---Activity-1]]
+
+`git clone USERNAME@trinity.cita.utoronto.ca:repos/gauss2d.git`
+
+Note that you will prompt you password twice, once from your computer to gateway, again from gateway to the server.
