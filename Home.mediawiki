@@ -66,10 +66,26 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |[https://github.com/ttricco/cta200h/tree/master/lecture8 Machine Learning]
 |-
 
+===Marking Scheme===
+The mark will be determined on the basis of three items:
+
+{| class="wikitable"
+|-
+|1. Class participation:
+|10%
+|-
+|2. Homework: 
+|30%
+|-
+|3. Project:
+| 60%
+|-
+|}
+
 ===Homeworks===
 In the first week students will work on a homework problem set related to the first week's lectures.  For the second week they will work on a week-long project that will be closely related to the research they do for the rest of the summer.  They will hand in their results for this project at the end of the course.
 
-The first problem set can be found [[here|https://github.com/ttricco/cta200h/blob/master/problemset1/problemset1.pdf]]  
+The first problem set can be found [[here|https://github.com/ttricco/cta200h/blob/master/problemset1/problemset1.pdf]] 
 
 ===Using the System===
 To download all course material to your computer:
