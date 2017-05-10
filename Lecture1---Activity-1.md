@@ -261,9 +261,9 @@ gitk
 
 The same procedure applies if the project is shared among collaborators.
 
-To set up a working directory on home computer
+To set up a working directory on home computer first [[set up ssh to use gateway as proxy | access git repo at CITA]] then clone the repo from a CITA server
 
-`git clone USERNAME@gw.cita.utoronto.ca:repos/gauss2d.git`
+`git clone USERNAME@trinity.cita.utoronto.ca:repos/gauss2d.git`
 
 A directory is created with the identical content as `/mnt/scratch-lustre/$USER/gauss2d`.
 
