@@ -43,7 +43,7 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |-
 |4. Fri May 12
 |Alex
-|[https://github.com/ttricco/cta200h/tree/master/lecture7 Fourier Methods]
+|[https://github.com/ttricco/cta200h/tree/master/lecture4 Fourier Methods]
 |-
 |5. Mon May 15
 |Carl
@@ -55,7 +55,7 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |-
 |7. Weds May 17
 |Mike
-|[https://github.com/ttricco/cta200h/tree/master/lecture4 High-performance Computing (Scinet)]
+|[https://github.com/ttricco/cta200h/tree/master/lecture7 High-performance Computing (Scinet)]
 |-
 |8. Thurs May 18
 |Joel
