@@ -1,6 +1,6 @@
 If you are on the CITA network you can `git clone`, `git pull` and `git push` between your laptop and a CITA server directly like `git XXX USERNAME@SERVER.cita.utoronto.ca`.
 
-However, CITA servers are not open to the Internet. To access a repo on a CITA server you need to either route your Internet traffic through CITA via VPN, or more easily with an SSH proxy. The following instruction works on Mac and Linux.
+However, CITA servers are not open to the Internet. To access a repo on a CITA server you need to set up an SSH proxy. The following instruction works on Mac and Linux.
 
 Add the following to `~/.ssh/config` **on your home computer/laptop**, substituting in your username. If `config` file doesn't exist just create one.
 
