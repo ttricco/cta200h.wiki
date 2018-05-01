@@ -1,39 +1,33 @@
-# CTA200 2017 Computing Information
+# CTA200 2018 Computing Information Sheet
 
-Welcome to the CITA Computing Course 2017! If you do not already have a CITA account, a course account is assigned to you and a sheet with your username and password should accompany this instruction. Below is some information to get you started with the CITA computing resources.
+Welcome to the CITA Computing Course 2018! If you do not already have a CITA account, a course account is assigned to you and a sheet with your username and password should accompany this instruction. Below is some information to get you started with the CITA computing resources.
 
 For more information, please visit the CITA Wiki at [http://wiki.cita.utoronto.ca/]()
 
-## Access CITA Computing System from a Computer in SSH561
+## Access CITA Computing System from a Computer in MP257
 
 A server is assigned to you based on where you are seated according to this diagram:
 
-						         ----------
-						         | podium |
-						         ----------
-						    ------------------------
-						    |        |        |Door|
-						    |        |        |-----
-						    | cosmo1 | cosmo2 |
-						    |        |        |
-						    |        |        |
-						    -------------------
-						    |        |        |
-						    |        |        |
-						    | cosmo3 | cosmo4 |
-						    |        |        |-----
-						    |        |        |Door|
-						    -----------------------
+            ----------
+            | podium |
+            ----------
+    ---------------------------
+    |   cosmo1   |   cosmo2   |
+    ---------------------------
+    |   cosmo4   |   cosmo3   |
+    ---------------------------
+            ----------
+            |  door  |
+            ----------
 
 
-
-1. Go to "Search files & programs", type "cygwin" to open a "**Cygwin64 Terminal**" and enter the following, replacing [server] and [username] with your assigned server -- **cosmo1**, **cosmo2**, **cosmo3** or **cosmo4** and username.
+1. Open a "**Cygwin64 Terminal**" and enter the following, replacing [server] and [username] with your assigned server -- **cosmo1**, **cosmo2**, **cosmo3** or **cosmo4** and username.
 
     `ssh -g -L5912:[server]:5912 [username]@gw2.cita.utoronto.ca`
 
     - If prompt "Are you sure you want to continue connecting (yes/no)?", type "yes".
     - **NB**: This terminal needs to remain open in order to maintain connection to the CITA system.
-2. Go to "Search files & programs", type "vnc" to open the "**VNC Viewer**", enter the following then click "Connect".
+2. Open the "**TigerVNC Viewer**", enter the following then click "Connect".
 
     `localhost:12`
 3. A new window with graphic desktop should pop up. Enter your CITA or course username and password to log in.
@@ -58,7 +52,7 @@ exit
 **Please destroy the sheet of paper with username and password after password change.**
 
 
-## Software Environment -- modules
+## Software Environment
 
 CITA servers run Linux CentOS 6 and come with the usual compilers (gcc, gfortran, icc, ifort), python, scientific
 software including Matlab, Mathematica (limited number of licenses), IDL, and libraries such as OpenMPI, fftw, gsl and much more. Multiple versions of most libraries exist according to need and are activated using the **modules** environment. For example, to view the available modules type:
@@ -67,29 +61,15 @@ software including Matlab, Mathematica (limited number of licenses), IDL, and li
 
 and to load a particular set of modules type e.g.,
 
-`module load gcc/6.3.0 openmpi/2.0.1-gcc-6.3.0`
+`module load gcc/7.3.0 openmpi/3.0.1-gcc-7.3.0`
 
 This would load version 6.3.0 of the gnu compilers along with the OpenMPI libraries and compilation wrappers
 for parallel programmes. Type `module` alone to see the various options available with the module command.
 
-For **Python**, the current latest version on our system is 2.7.13. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes.
+For **Python**, the current latest version on our system is 2.7.14. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes.
 
 To load this version of Python, type
 
-`module load gcc/5.4.0 python/2.7.13`
+`module load gcc/7.3.0 python/2.7.14`
 
 Please refer to article "[Using and Developing with Python](http://wiki.cita.utoronto.ca/mediawiki/index.php/Using_and_Developing_with_Python)" in the CITA wiki for instructions on installing Python modules on your own.
-
-# Remove lock from running firefox process
-
-Firefox cannot run on multiple sessions. If you exit a VNC session while firefox is still running, the next time you connect to VNC and start firefox you may encounter the error "firefox is already running". The first thing you need to do is to find the running firefox process and terminate it.
-
-`ps aux | grep $USER.*firefox | grep -v grep | awk '{print $2}' | xargs kill -9`
-
-You may want to run this on all cosmoN servers you connected to before.
-
-If this doesn't work you may need to manually remove the lock files left by previous instances of firefox.
-
-`cd ~/.mozilla/firefox/[Profile name]/` where [Profile name] is a random looking string followed by '.default-' and a numerical sequence. Then remove two files 'lock' and '.parentlock'
-
-`rm lock .parentlock`
