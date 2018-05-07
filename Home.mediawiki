@@ -58,11 +58,11 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |-
 |8. Thurs May 17
 |Carl
-|[https://github.com/ttricco/cta200h/tree/master/lecture9 Monte Carlo Methods]
+|[https://github.com/ttricco/cta200h/tree/master/lecture8 Monte Carlo Methods]
 |-
 |9. Fri May 18
 |Dan
-|[https://github.com/ttricco/cta200h/tree/master/lecture8 Machine Learning]
+|[https://github.com/ttricco/cta200h/tree/master/lecture9 Machine Learning]
 |-
 
 ===Marking Scheme===
