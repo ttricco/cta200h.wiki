@@ -14,7 +14,6 @@ Location: '''MP 257''' -- computer lab on the second floor of the McLennan annex
 **Terrence Tricco -- ttricco at cita utoronto ca 
 **Carl Haster -- haster at cita utoronto ca
 **Mike Nolta -- mike at nolta net
-**Katerina Chatziioannou -- kchatziioannou at cita utoronto ca
 **Alex van Engelen -- engelen at cita utoronto ca
 **Joel Meyers -- jmeyers at cita utoronto ca
 **Dan Tamayo -- dtamayo at cita utoronto ca
@@ -42,24 +41,24 @@ This is a list of dates and topics for the course. (Preliminary -- subject to ch
 |[https://github.com/ttricco/cta200h/tree/master/lecture3  Intro to Numerical Computing]
 |-
 |4. Fri May 11
-|Alex
-|[https://github.com/ttricco/cta200h/tree/master/lecture4 Fourier Methods]
+|Mike
+|[https://github.com/ttricco/cta200h/tree/master/lecture4  High-performance Computing (Scinet)]
 |-
 |5. Mon May 14
-|Carl
-|[https://github.com/ttricco/cta200h/tree/master/lecture5 Statistics and Data Analysis Tools]
+|Alex
+|[https://github.com/ttricco/cta200h/tree/master/lecture5  Fourier Methods]
 |-
 |6. Tues May 15
-|Katerina
-|[https://github.com/ttricco/cta200h/tree/master/lecture6 Monte Carlo Methods]
+|Joel
+|[https://github.com/ttricco/cta200h/tree/master/lecture6 Symbolic Computation]
 |-
 |7. Weds May 16
-|Mike
-|[https://github.com/ttricco/cta200h/tree/master/lecture7 High-performance Computing (Scinet)]
+| Carl
+|[https://github.com/ttricco/cta200h/tree/master/lecture7 Statistics and Data Analysis Tools]
 |-
 |8. Thurs May 17
-|Joel
-|[https://github.com/ttricco/cta200h/tree/master/lecture9 Symbolic Computation]
+|Carl
+|[https://github.com/ttricco/cta200h/tree/master/lecture9 Monte Carlo Methods]
 |-
 |9. Fri May 18
 |Dan
