@@ -27,7 +27,7 @@ A server is assigned to you based on where you are seated according to this diag
 
     - If prompt "Are you sure you want to continue connecting (yes/no)?", type "yes".
     - **NB**: This terminal needs to remain open in order to maintain connection to the CITA system.
-2. Open the "**TigerVNC Viewer**", enter the following then click "Connect".
+2. Open "**TigerVNC Viewer**", enter the following then click "Connect".
 
     `localhost:12`
 3. A new window with graphic desktop should pop up. Enter your CITA or course username and password to log in.
@@ -51,6 +51,12 @@ exit
 
 **Please destroy the sheet of paper with username and password after password change.**
 
+## Course Material
+
+The course homepage is [https://github.com/ttricco/cta200h/wiki]().  
+Material for the first lecture, Scientific computing workflow in Linux, can be accessed from the sidebar. Material for the rest of the course is available online at [https://github.com/ttricco/cta200h](). To follow the exercises you should copy the material to your computer with
+
+`git clone https://github.com/ttricco/cta200h.git`{.bash}
 
 ## Software Environment
 
@@ -61,15 +67,12 @@ software including Matlab, Mathematica (limited number of licenses), IDL, and li
 
 and to load a particular set of modules type e.g.,
 
-`module load gcc/7.3.0 openmpi/3.0.1-gcc-7.3.0`
+`module load gcc/5.4.0 openmpi/2.0.0-gcc-5.4.0`
 
-This would load version 6.3.0 of the gnu compilers along with the OpenMPI libraries and compilation wrappers
-for parallel programmes. Type `module` alone to see the various options available with the module command.
+This would load version 5.4.0 of the gnu compilers along with the OpenMPI libraries and compilation wrappers for parallel programmes. Type `module` alone to see the various options available with the module command.
 
-For **Python**, the current latest version on our system is 2.7.14. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes.
+For **Python**, the current latest versions on our system are 2.7.14 and 3.6.4. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes. However, we may use an older module in this course for compatibility reason.
 
-To load this version of Python, type
-
-`module load gcc/7.3.0 python/2.7.14`
+`module load gcc/5.4.0 python/2.7.12`
 
 Please refer to article "[Using and Developing with Python](http://wiki.cita.utoronto.ca/mediawiki/index.php/Using_and_Developing_with_Python)" in the CITA wiki for instructions on installing Python modules on your own.
