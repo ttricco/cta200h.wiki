@@ -18,9 +18,9 @@ The majority of the time you only use the same few git commands. Use `git clone`
 
 With this you then have all the files that are part of this project and also the history of each file. 
 
-Now that you have cloned a repository, how do you commit changes you make? You've already invested a couple of hours editing the code, adding new functions, fixing bugs, and introducing new bugs by accident. To save your changes and store them on the central repository, use the commands `git add`, `git commit`, and `git push`.
+Now that you have cloned a repository, how do you commit changes you make? Say you've already invested a couple of hours editing the code, adding new functions, fixing bugs, and introducing new bugs by accident. To save your changes and store them on the central repository, use the commands `git add`, `git commit`, and `git push`.
 
-`git add` tells git which files you want to be part of the commit. This command adds the specified files to the list of files to be committed. You may wonder why git doesn't just add all changes files, but possibly you have changed multiple things and you only want to commit specific files.
+`git add` tells git which files you want to be part of the commit. This command adds the specified files to the list of files to be committed. You may wonder why git doesn't just add all changed files, but possibly you have changed multiple things and you only want to commit specific files.
 
 `git commit` adds those changes to your local repository. As mentioned in the introduction, each local copy is also its own repository. Each commit requires a message to explain the changes that have been made. This then is a record for yourself, but also for everyone else who uses the code to quickly understand what you've changed.
 
