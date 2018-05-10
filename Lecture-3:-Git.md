@@ -28,7 +28,7 @@ Now that you have cloned a repository, how do you commit changes you make? Say y
 
 `git pull` is the reverse of git push. Instead of sending your updates to the central repository with `git push`, you use `git pull` to obtain the updates other people have pushed to the central repository. This should be done regularly so that you are working with the same version as everyone else.
 
-### Example
+#### Example
 
 First update to the latest version of code using `git pull`, then add the file(s) you want to commit, commit them with a message explaining your changes, and finally push them to the central repository.
 
@@ -49,7 +49,7 @@ If you've made several changes and forgotten to commit them individually, don't 
 
 - **Keep commit messages precise.** 
 
-This is easier if you are making atomic commits. Don't add vague commit messages such as "_Fixed bug_". Instead, write a message like "_Fixed temperature function to avoid sqrt of negative number_".
+This is easier if you are making atomic commits. Avoid vague commit messages such as "_Fixed bug_". Instead, write a clear messages like "_Fixed temperature function to avoid sqrt of negative number_".
 
 - **Make commits as you are developing.**
 
@@ -71,7 +71,7 @@ Creating a new repository on github or other online git repositories is easy. Ju
 
 ## Dealing with Commit Conflicts: git stash
 
-One common scenario is that you have forgotten to do a `git pull` for a while. And since your last pull, changes have been pushed to the central repository. You've also been editing the code in your local copy. Now if you've modified some of the same files that have been changed on the central repository, how do you reconcile the difference?
+One common scenario is that you have forgotten to do a `git pull` for a while. Since your last pull, changes have been pushed to the central repository, but you've also been editing the code in your local copy. If you've modified some of the same files that have been changed on the central repository, how do you reconcile the difference?
 
 That's where `git stash` comes in. Using this you can temporarily store the changes you've made. This reverts the files back to their original state, allowing you to do a `git pull`. After you have the central repository version of those files, you can un-stash your changes (`git stash pop`), applying them to newly updated code version. From here, you can proceed as normal with `git add`, `git commit`, `git pull`. 
 
@@ -97,7 +97,7 @@ Aborting
 
 This warns me that the changes I've made to main.cpp would be lost if `git pull` proceeded since this file on the repository has been new modifications.
 
-Let's use `git stash` to get both sets of changes. First, use `git stash` to store our local changes, then do `git pull` to get the latest version, then `git stash pop` to apply our stashed changes.
+Let's use `git stash` to get both sets of changes. First, use `git stash` to store our local changes, followed by `git pull` to update to the latest version, then `git stash pop` to apply our stashed changes.
 
 ```console
 $> git stash
@@ -123,11 +123,11 @@ Now we have main.cpp which has both the changes we've made and the most recent c
 
 In the previous example, `git stash pop` was able to auto-merge our changes with the changes on the central repository. Git can do this when the changes are in unrelated parts of the file. 
 
-However, if your changes are in the same part of the code that was changed on the central repository, then git cannot auto-merge the two. Wherever there are conflicting lines of code, it will insert both and it is up to you to merge them by hand. The merged file can then be committed afterwards.
+However, if changes are in the same part of the code, then git cannot auto-merge the two. Wherever there are conflicting lines of code, git will insert both and leave it up to you to merge them by hand. The merged file can then be committed afterwards.
 
 ### Example
 
-I have already performed a `git stash` and `git pull`. Now I try to pop my stashed changes.
+Let's say I have already performed a `git stash` and `git pull`. Now I try to pop my stashed changes.
 
 ```console
 $> git stash pop
