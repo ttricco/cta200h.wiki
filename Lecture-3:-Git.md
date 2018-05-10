@@ -43,7 +43,7 @@ git push
 
 - **Keep your commits atomic.** 
 
-An atomic commit only contains one addition or fix. Use atomic commits to keep each commit related to only one task. This improves readability of commit messages since they are focused and short, and importantly helps in tracking down bugs. When each commit changes only one thing, it becomes easier to identify which commit broke your code. Imagine if each commit were large that changes multiple areas of the code, then it becomes difficult to disentangle changes to track down the bug. 
+An atomic commit only contains one addition or fix. Use atomic commits to keep each commit related to only one task. This improves readability of commit messages since they are focused and short, and importantly helps in tracking down bugs. When each commit changes only one thing, it becomes easier to identify which commit broke your code. If each commit is large and changes multiple areas of the code, then it becomes difficult to disentangle changes to track down the bug. 
 
 If you've made several changes and forgotten to commit them individually, don't fret. Use `git add -p` (meaning patch) to commit individual parts of a file.
 
